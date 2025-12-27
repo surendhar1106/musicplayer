@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+    font-family: Arial, sans-serif;
+}
+.card {
+    background-color: #1e1e1e;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+}
+.icon-box {
+    font-size: 50px;
+    color: #ff4920;
+    margin-bottom: 10px;
+}
+.song-name {
+    margin: 5px 0;
+}
+.artist-name {
+    font-size: 14px;
+    color: #aaa;
+}
+.bar {
+    background-color: #333;
+    height: 6px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+.fill {
+    background-color: #ff4920;
+    width: 40%;
+    height: 100%;
+    border-radius: 10px;
+}
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #ccc;
+}
+.buttons {
+    margin-top: 15px;
+}
+button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+.play {
+    font-size: 30px;
+    color: #ff4920;
+}
